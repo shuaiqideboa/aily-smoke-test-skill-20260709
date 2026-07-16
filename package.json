@@ -1,0 +1,10 @@
+{
+  "name": "aily-smoke-test-skill-automation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "eval": "node scripts/eval.mjs",
+    "verify": "node scripts/run.mjs"
+  }
+}

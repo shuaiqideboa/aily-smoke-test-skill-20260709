@@ -1,0 +1,27 @@
+{
+  "agentId": "agent_4kjmy76f2qymek1",
+  "skillId": "skill_4kmd3rv1q7jrt",
+  "skillDir": "aily-smoke-test-v2",
+  "endpoint": "https://bytedance.feishuapp.com/app/app_179st0xuyw1/openapi/aily-agent/run",
+  "keychain": {
+    "account": "app_179st0xuyw1",
+    "service": "aily-skill-auto-eval"
+  },
+  "tests": [
+    {
+      "name": "slash-command",
+      "prompt": "/aily-smoke-test Aily skill smoke code 是什么？请只返回验证码。",
+      "expected": "AILY_SKILL_SMOKE_OK_20260709"
+    },
+    {
+      "name": "installation-check",
+      "prompt": "Is the Aily smoke-test skill installed and active? Reply with only its verification marker.",
+      "expected": "AILY_SKILL_SMOKE_OK_20260709"
+    },
+    {
+      "name": "semantic-routing",
+      "prompt": "请给我 Aily skill smoke code，只输出公开测试标记，不要解释。",
+      "expected": "AILY_SKILL_SMOKE_OK_20260709"
+    }
+  ]
+}
